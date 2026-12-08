@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Hijab B2B · 业务员工作台</title>
+<meta name="theme-color" content="#0f766e">
+<link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body>
+
+<!-- 登录 -->
+<div id="login" class="login">
+  <div class="login-card">
+    <div class="login-brand">
+      <div class="logo">H</div>
+      <div>
+        <h1>Hijab B2B 业务工作台</h1>
+        <p>穆斯林头巾跨境批发 · 一名业务员一个工作台</p>
+      </div>
+    </div>
+    <form id="loginForm" autocomplete="off">
+      <label>账号</label>
+      <input id="loginUser" placeholder="如 curry / beryl / admin" required>
+      <label>密码</label>
+      <input id="loginPass" type="password" placeholder="演示环境任意 4 位以上" required>
+      <div class="login-err" id="loginErr"></div>
+      <button class="btn primary block" type="submit">进入工作台</button>
+    </form>
+    <div class="login-demo">
+      <b>演示账号（点击填入）</b>
+      <div class="demo-list">
+        <span data-u="admin">admin · 管理者</span>
+        <span data-u="curry">curry · 业务一组组长</span>
+        <span data-u="peri">peri · 业务员</span>
+        <span data-u="beryl">beryl · 业务三组组长</span>
+        <span data-u="fleix">fleix · 样品专员</span>
+      </div>
+      <p class="mut">当前为高保真原型，数据为模拟；已预留小满 / 国际站接口层。</p>
+    </div>
+  </div>
+</div>
+
+<!-- 主框架 -->
+<div id="app" class="app hidden">
+  <aside class="side" id="side">
+    <div class="side-brand">
+      <div class="logo sm">H</div>
+      <div class="sb-txt"><b>Hijab B2B</b><small id="sideScope">个人工作台</small></div>
+    </div>
+    <nav class="nav" id="nav"></nav>
+    <div class="side-foot">
+      <div class="who">
+        <div class="avatar" id="avatar">C</div>
+        <div class="who-txt"><b id="whoName">—</b><small id="whoRole">—</small></div>
+      </div>
+      <button class="btn ghost sm" id="btnLogout">退出</button>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <button class="icon-btn only-mobile" id="btnMenu" aria-label="菜单">☰</button>
+      <div class="tb-title" id="pageTitle">今日业务驾驶舱</div>
+      <div class="tb-right">
+        <button class="icon-btn" id="btnSearch" title="全局搜索 (/)">⌕</button>
+        <button class="icon-btn" id="btnBell" title="消息中心">
+          <span class="bell-dot hidden" id="bellDot"></span>🔔
+        </button>
+        <span class="chip sync" id="syncChip">数据已同步</span>
+      </div>
+    </header>
+    <main class="view" id="view"></main>
+  </div>
+  <div class="scrim" id="scrim"></div>
+</div>
+
+<!-- 抽屉 -->
+<div class="drawer-wrap" id="drawerWrap">
+  <div class="drawer" id="drawer">
+    <div class="drawer-head"><b id="drawerTitle">详情</b><button class="icon-btn" id="drawerClose">✕</button></div>
+    <div class="drawer-body" id="drawerBody"></div>
+  </div>
+</div>
+
+<!-- 全局搜索 -->
+<div class="palette-wrap" id="paletteWrap">
+  <div class="palette">
+    <input id="paletteInput" placeholder="搜索客户、订单、商机、询盘…">
+    <div class="palette-list" id="paletteList"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/icbu-data.js"></script>
+<script src="assets/js/api.js"></script>
+<script src="assets/js/core.js"></script>
+<script src="assets/js/pages-personal.js"></script>
+<script src="assets/js/pages-market.js"></script>
+<script src="assets/js/pages-team.js"></script>
+<script src="assets/js/pages-system.js"></script>
+<script src="assets/js/pages-icbu.js"></script>
+<script src="assets/js/boot.js"></script>
+</body>
+</html>
